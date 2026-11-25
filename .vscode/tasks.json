@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./function_2/nodejs/public/fonts/fa-solid-600.ttf"],
+      "args": ["./function_2/nodejs/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
